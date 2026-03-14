@@ -1,0 +1,13 @@
+# dependencies
+node_modules
+
+# output
+.output
+.nuxt
+
+# logs
+npm-debug.log*
+
+# env
+.env
+.env.*

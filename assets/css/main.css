@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-1: #f8fafc;
+  --bg-2: #fff7ed;
+  --surface: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+}
+
+body {
+  margin: 0;
+  font-family: 'Space Grotesk', sans-serif;
+  color: var(--text-main);
+  background: radial-gradient(circle at 10% 10%, var(--bg-2), transparent 35%),
+    radial-gradient(circle at 90% 20%, #e0f2fe, transparent 30%),
+    var(--bg-1);
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'IBM Plex Serif', serif;
+}
+
+.card {
+  @apply rounded-2xl bg-white shadow-frame border border-slate-100;
+}
+
+.prose-content p {
+  @apply leading-8 text-slate-700;
+}
